@@ -33,3 +33,8 @@ Keep or review carefully:
 - `photo_gallery`
 - family folders such as `jenny`, `nathan`, and `willow`
 
+## Personal Pages
+
+`theo`, `natalie`, `rocky`, and `bowen` hold starter pages only. Once one of
+them begins editing on the host, the live folder is the source of truth. Do not
+upload this repository's copy over it.

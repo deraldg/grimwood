@@ -6,6 +6,10 @@
   <title>Nathan - Grimwood Family Portal</title>
   <meta name="description" content="Nathan's family space in the Grimwood Family Portal.">
   <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .branch { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    @media (max-width: 820px) { .branch { grid-template-columns: 1fr 1fr; } }
+  </style>
 </head>
 <body>
   <main class="page">
@@ -44,6 +48,40 @@
         </div>
       </div>
     </header>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Nathan's branch</div>
+          <h2>Theo, Natalie, Rocky, and Bowen</h2>
+        </div>
+        <p>
+          Each of them has a page of their own.
+        </p>
+      </div>
+      <div class="grid branch">
+        <a class="tile" href="../theo/">
+          <span class="tag gold">Family</span>
+          <strong>Theo</strong>
+          <span>Visit Theo's page.</span>
+        </a>
+        <a class="tile" href="../natalie/">
+          <span class="tag blue">Family</span>
+          <strong>Natalie</strong>
+          <span>Visit Natalie's page.</span>
+        </a>
+        <a class="tile" href="../rocky/">
+          <span class="tag clay">Family</span>
+          <strong>Rocky</strong>
+          <span>Visit Rocky's page.</span>
+        </a>
+        <a class="tile" href="../bowen/">
+          <span class="tag rose">Family</span>
+          <strong>Bowen</strong>
+          <span>Visit Bowen's page.</span>
+        </a>
+      </div>
+    </section>
 
     <section class="section">
       <div class="section-head">
