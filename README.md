@@ -28,7 +28,7 @@ Keep or review carefully:
 - `x64base`
 - `x64base-site`
 - `derald.com`
-- `grimwood_ged`
+- `grimwood_ged` (taken offline January 2027; kept in a private folder on the host)
 - `photos`
 - `photo_gallery`
 - family folders such as `jenny`, `nathan`, and `willow`
