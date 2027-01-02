@@ -4,74 +4,88 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Paul - Grimwood Family Portal</title>
-  <meta name="description" content="Paul's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Paul's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Paul's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #00b8c4; color: #06283d; font: 20px/1.5 "Comic Sans MS", "Chalkboard SE", "Marker Felt", sans-serif; text-align: center; }
+    main { padding: 0 18px 30px; }
+    h1 { font-size: clamp(5rem, 19vw, 13rem); line-height: .9; color: #fff; -webkit-text-stroke: 5px #06283d; paint-order: stroke fill; }
+    .buddy { background: none; border: 0; padding: 0; width: min(760px, 100%); display: block; margin: 0 auto; }
+    .buddy svg { display: block; width: 100%; height: auto; }
+    .say { font-size: clamp(1.3rem, 3vw, 1.9rem); min-height: 1.6em; }
+    .about { max-width: 38ch; margin: 24px auto 0; font-size: 1.2rem; }
+    .links { justify-content: center; }
+    .mouth path { display: none; } .mouth path.on { display: block; }
+    .wiggle { transform-box: fill-box; transform-origin: 50% 50%; animation: wiggle .5s ease-in-out; }
+    @keyframes wiggle { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+    :focus-visible { outline: 5px dashed #06283d; outline-offset: 4px; border-radius: 30px; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../jenny/">Jenny</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../jenny/">Jenny's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Paul</h1>
-            <p class="lede">
-              This space belongs to Paul. It is part of the Grimwood Family
-              Portal, on Jenny's branch, and it is Paul's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Paul</h2>
-            <p>
-              This is only a starter page. Paul can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </header>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Paul</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Paul's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../jenny/">
-          <span class="tag blue">Family</span>
-          <strong>Jenny</strong>
-          <span>Go to Jenny's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
-    </section>
+  <main>
+    <h1>Paul</h1>
+    <button type="button" class="buddy" id="buddy" aria-label="Make the sea creature pull a new face">
+      <svg viewBox="0 0 760 446" aria-hidden="true">
+        <g fill="none" stroke="#fff" stroke-width="6"><circle cx="90" cy="120" r="22"/><circle cx="128" cy="60" r="12"/><circle cx="670" cy="90" r="26"/><circle cx="634" cy="30" r="12"/></g>
+        <g id="body">
+          <g fill="none" stroke="#06283d" stroke-width="44" stroke-linecap="round"><path d="M240 290q-80 20-90 100M310 320q-30 30-40 90M450 320q30 30 40 90M520 290q80 20 90 100"/></g>
+          <g fill="none" stroke="#ff7a59" stroke-width="32" stroke-linecap="round"><path d="M240 290q-80 20-90 100M310 320q-30 30-40 90M450 320q30 30 40 90M520 290q80 20 90 100"/></g>
+          <path d="M190 210q0-170 190-170t190 170q0 150-190 150T190 210z" fill="#ff7a59" stroke="#06283d" stroke-width="7"/>
+          <g fill="#ffb199"><circle cx="250" cy="252" r="24"/><circle cx="510" cy="252" r="24"/></g>
+          <g fill="#fff" stroke="#06283d" stroke-width="7"><circle cx="310" cy="172" r="56"/><circle cx="450" cy="160" r="68"/></g>
+          <g id="eyes" fill="#06283d"><circle cx="310" cy="172" r="25"/><circle cx="450" cy="160" r="30"/></g>
+          <g class="mouth" fill="none" stroke="#06283d" stroke-width="8" stroke-linecap="round">
+            <path class="on" d="M320 272q60 56 120 0"/>
+            <path d="M380 262a24 30 0 1 0 .1 0z" fill="#06283d"/>
+            <path d="M310 280q18-24 35 0t35 0t35 0t35 0"/>
+            <path d="M322 268h116q-6 60-58 60t-58-60zM380 300q34-8 22 46q-26 14-36-2z" fill="#ffd400"/>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <p class="say" id="say" aria-live="polite">Press me for a new face.</p>
+    <p class="about">Paul is adorable, quirky, and likes The Mandalorian and the Aquanauts game.</p>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Paul can change any of it.</p>
   </footer>
+
+  <script>
+    // The eyes follow your pointer, and pressing the creature changes its face.
+    var buddy = document.getElementById('buddy');
+    var eyes = document.getElementById('eyes');
+    var body = document.getElementById('body');
+    var mouths = document.querySelectorAll('.mouth path');
+    var words = ['Press me for a new face.', 'Whoa!', 'Hmm, wobbly.', 'Bleh!'];
+    var face = 0;
+    addEventListener('pointermove', function (e) {
+      var box = buddy.getBoundingClientRect();
+      var x = e.clientX - (box.left + box.width / 2), y = e.clientY - (box.top + box.height * 0.4);
+      var far = Math.hypot(x, y) || 1, reach = Math.min(22, far / 8);
+      eyes.setAttribute('transform', 'translate(' + x / far * reach + ' ' + y / far * reach + ')');
+    });
+    buddy.addEventListener('click', function () {
+      mouths[face].classList.remove('on');
+      face = (face + 1) % mouths.length;
+      mouths[face].classList.add('on');
+      document.getElementById('say').textContent = words[face];
+      body.classList.remove('wiggle'); void body.getBoundingClientRect(); body.classList.add('wiggle');
+    });
+  </script>
 </body>
 </html>

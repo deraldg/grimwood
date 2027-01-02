@@ -4,74 +4,82 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nolan - Grimwood Family Portal</title>
-  <meta name="description" content="Nolan's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Nolan's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Nolan's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #1d5fd1; color: #fff; font: 18px/1.5 "Arial Black", "Arial Bold", Impact, sans-serif; }
+    main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 5vw; align-items: center; padding: 0 clamp(18px, 5vw, 64px) 30px; }
+    h1 { grid-column: 1 / -1; font-size: clamp(4.4rem, 20vw, 17rem); line-height: .8; letter-spacing: -.07em; color: #ffd400; }
+    .cube { width: 100%; max-height: 62vh; }
+    .cube svg { display: block; width: 100%; height: 100%; max-height: 62vh; transition: transform .6s cubic-bezier(.3, 1.4, .5, 1); }
+    .going .cube svg { transform: rotate(60deg); }
+    .timer p { font-size: clamp(1.15rem, 2.2vw, 1.6rem); line-height: 1.35; }
+    output { display: block; font-size: clamp(4rem, 11vw, 9rem); line-height: 1.1; font-variant-numeric: tabular-nums; letter-spacing: -.05em; margin-top: 12px; }
+    .timer button { background: #fff; color: #15151f; border: 0; border-radius: 12px; padding: 18px 34px; font-size: 1.25rem; }
+    .timer .result { min-height: 3em; margin-top: 18px; font: bold 1.1rem/1.5 Arial, sans-serif; }
+    :focus-visible { outline: 5px solid #ffd400; outline-offset: 4px; }
+    .about { grid-column: 1 / -1; font: bold 1.2rem/1.5 Arial, sans-serif; max-width: 48ch; }
+    .links { font: bold 1rem/1.5 Arial, sans-serif; }
+    @media (max-width: 720px) { main { grid-template-columns: 1fr; } .cube svg { max-height: 44vh; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../jenny/">Jenny</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../jenny/">Jenny's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Nolan</h1>
-            <p class="lede">
-              This space belongs to Nolan. It is part of the Grimwood Family
-              Portal, on Jenny's branch, and it is Nolan's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Nolan</h2>
-            <p>
-              This is only a starter page. Nolan can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </header>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Nolan</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Nolan's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../jenny/">
-          <span class="tag blue">Family</span>
-          <strong>Jenny</strong>
-          <span>Go to Jenny's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
-    </section>
+  <main id="page">
+    <h1>Nolan</h1>
+    <div class="cube">
+      <svg viewBox="0 0 560 640" role="img" aria-label="A mixed-up puzzle cube"><g transform="matrix(.866 .5 -.866 .5 280 20)"><rect width="300" height="300" fill="#15151f"/><rect x="6" y="6" width="88" height="88" rx="12" fill="#f46036"/><rect x="106" y="6" width="88" height="88" rx="12" fill="#ffd400"/><rect x="206" y="6" width="88" height="88" rx="12" fill="#d7263d"/><rect x="6" y="106" width="88" height="88" rx="12" fill="#ffffff"/><rect x="106" y="106" width="88" height="88" rx="12" fill="#1b998b"/><rect x="206" y="106" width="88" height="88" rx="12" fill="#1b998b"/><rect x="6" y="206" width="88" height="88" rx="12" fill="#f46036"/><rect x="106" y="206" width="88" height="88" rx="12" fill="#d7263d"/><rect x="206" y="206" width="88" height="88" rx="12" fill="#d7263d"/></g><g transform="matrix(.866 .5 0 1 20.2 170)"><rect width="300" height="300" fill="#15151f"/><rect x="6" y="6" width="88" height="88" rx="12" fill="#d7263d"/><rect x="106" y="6" width="88" height="88" rx="12" fill="#1b998b"/><rect x="206" y="6" width="88" height="88" rx="12" fill="#1d5fd1"/><rect x="6" y="106" width="88" height="88" rx="12" fill="#ffd400"/><rect x="106" y="106" width="88" height="88" rx="12" fill="#d7263d"/><rect x="206" y="106" width="88" height="88" rx="12" fill="#f46036"/><rect x="6" y="206" width="88" height="88" rx="12" fill="#1d5fd1"/><rect x="106" y="206" width="88" height="88" rx="12" fill="#1d5fd1"/><rect x="206" y="206" width="88" height="88" rx="12" fill="#ffd400"/></g><g transform="matrix(.866 -.5 0 1 280 320)"><rect width="300" height="300" fill="#15151f"/><rect x="6" y="6" width="88" height="88" rx="12" fill="#ffd400"/><rect x="106" y="6" width="88" height="88" rx="12" fill="#f46036"/><rect x="206" y="6" width="88" height="88" rx="12" fill="#d7263d"/><rect x="6" y="106" width="88" height="88" rx="12" fill="#ffd400"/><rect x="106" y="106" width="88" height="88" rx="12" fill="#f46036"/><rect x="206" y="106" width="88" height="88" rx="12" fill="#d7263d"/><rect x="6" y="206" width="88" height="88" rx="12" fill="#ffffff"/><rect x="106" y="206" width="88" height="88" rx="12" fill="#ffd400"/><rect x="206" y="206" width="88" height="88" rx="12" fill="#ffd400"/></g></svg>
+    </div>
+    <div class="timer">
+      <p>Nolan can solve a Rubik's Cube in about a minute. How fast are you?</p>
+      <output id="clock">0:00.0</output>
+      <button type="button" id="go">Start the timer</button>
+      <p class="result" id="result" aria-live="polite"></p>
+    </div>
+    <p class="about">Nolan is quirky and likes The Mandalorian and the Aquanauts game.</p>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Nolan can change any of it.</p>
   </footer>
+
+  <script>
+    // A stopwatch for solving a cube.
+    var clock = document.getElementById('clock');
+    var go = document.getElementById('go');
+    var result = document.getElementById('result');
+    var began = 0, ticking = null;
+    function seconds() { return (performance.now() - began) / 1000; }
+    function show(s) {
+      var tenths = Math.floor(s * 10);
+      clock.textContent = Math.floor(tenths / 600) + ':' + ('0' + (tenths % 600 / 10).toFixed(1)).slice(-4);
+    }
+    go.addEventListener('click', function () {
+      if (ticking) {
+        clearInterval(ticking); ticking = null;
+        var s = seconds(); show(s);
+        go.textContent = 'Start the timer';
+        result.textContent = s <= 60 ? 'Done in a minute or less.' : 'That is ' + Math.round(s - 60) + ' seconds over a minute. Mix it up and try again.';
+      } else {
+        began = performance.now(); result.textContent = ''; show(0);
+        ticking = setInterval(function () { show(seconds()); }, 100);
+        go.textContent = 'Stop the timer';
+      }
+      document.getElementById('page').classList.toggle('going', !!ticking);
+    });
+  </script>
 </body>
 </html>

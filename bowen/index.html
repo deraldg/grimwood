@@ -4,75 +4,108 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bowen - Grimwood Family Portal</title>
-  <meta name="description" content="Bowen's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Bowen's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Bowen's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #e8f1fb; color: #17324d; font: 18px/1.55 "Courier New", Courier, monospace; font-weight: bold; }
+    main { padding: 1vh clamp(18px, 5vw, 64px) 40px; }
+    .top { display: flex; flex-wrap: wrap; gap: 20px 50px; align-items: end; justify-content: space-between; margin-bottom: 28px; }
+    h1 { font-size: clamp(3.8rem, 13vw, 9.5rem); line-height: .85; letter-spacing: -.08em; }
+    .top p { max-width: 32ch; font-size: 1.15rem; }
+    .wall { display: grid; grid-template-columns: repeat(20, 1fr); border: 4px solid #17324d; background: #fff; }
+    .wall button { aspect-ratio: 1; border: 1px solid #b9cfe4; background: #fff; padding: 0; min-width: 0; }
+    .wall button:hover { box-shadow: inset 0 0 0 4px #17324d; }
+    .wall button:not([data-c="0"]) { border-color: rgba(0, 0, 0, .28); }
+    [data-c="1"] { background: #f2542d !important; } [data-c="2"] { background: #f5b700 !important; }
+    [data-c="3"] { background: #1f8a70 !important; } [data-c="4"] { background: #2b6cb0 !important; }
+    [data-c="5"] { background: #7a4a2a !important; }
+    .tools { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 54px; }
+    .tools button { height: 50px; min-width: 50px; border: 4px solid #17324d; color: #17324d; background: #fff; padding: 0 14px; }
+    .tools button[aria-pressed="true"] { transform: translateY(-6px); box-shadow: 0 6px 0 #17324d; }
+    :focus-visible { outline: 4px solid #d6006c; outline-offset: 2px; position: relative; z-index: 1; }
+    .about { font-size: 1.15rem; max-width: 50ch; }
+    @media (max-width: 700px) { .wall { grid-template-columns: repeat(10, 1fr); } .wall button:nth-child(20n+11), .wall button:nth-child(20n+12), .wall button:nth-child(20n+13), .wall button:nth-child(20n+14), .wall button:nth-child(20n+15), .wall button:nth-child(20n+16), .wall button:nth-child(20n+17), .wall button:nth-child(20n+18), .wall button:nth-child(20n+19), .wall button:nth-child(20n) { display: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../nathan/">Nathan</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../nathan/">Nathan's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Bowen</h1>
-            <p class="lede">
-              This space belongs to Bowen. It is part of the Grimwood Family
-              Portal, on Nathan's branch, and it is Bowen's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Bowen</h2>
-            <p>
-              This is only a starter page. Bowen can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </header>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Bowen</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Bowen's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../nathan/">
-          <span class="tag blue">Family</span>
-          <strong>Nathan</strong>
-          <span>Go to Nathan's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
-    </section>
+  <main>
+    <div class="top">
+      <h1>Bowen</h1>
+      <p>Bowen loves to build, draw, and create. Pick a block and build on the wall.</p>
+    </div>
+    <div class="wall" id="wall" role="group" aria-label="Building wall"></div>
+    <div class="tools" role="group" aria-label="Blocks">
+      <button type="button" data-c="1" aria-label="Red block" aria-pressed="true"></button>
+      <button type="button" data-c="2" aria-label="Yellow block" aria-pressed="false"></button>
+      <button type="button" data-c="3" aria-label="Green block" aria-pressed="false"></button>
+      <button type="button" data-c="4" aria-label="Blue block" aria-pressed="false"></button>
+      <button type="button" data-c="5" aria-label="Brown block" aria-pressed="false"></button>
+      <button type="button" data-c="0" aria-pressed="false">Remove</button>
+      <button type="button" id="clear">Clear the wall</button>
+    </div>
+    <p class="about">Bowen can micro-focus when he is creating. He loves Minecraft and is talented in art.</p>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Bowen can change any of it.</p>
   </footer>
+
+  <script>
+    // Each number is a block: 0 empty, 1 red, 2 yellow, 3 green, 4 blue, 5 brown.
+    // Change the numbers to change the picture people see first.
+    var start = [
+      '00000000000000000000',
+      '00001100000000000000',
+      '00011110000000033300',
+      '00111111000000333330',
+      '01111111100000333330',
+      '00222222000000033300',
+      '00242242000000005000',
+      '00222222000000005000',
+      '00225522000000005000',
+      '33333333333333333333'
+    ];
+    var wall = document.getElementById('wall');
+    var names = ['empty', 'red', 'yellow', 'green', 'blue', 'brown'];
+    var block = '1';
+    function put(square, kind) {
+      square.dataset.c = kind;
+      square.setAttribute('aria-label', square.dataset.place + ', ' + names[kind]);
+    }
+    start.forEach(function (row, r) {
+      row.split('').forEach(function (kind, c) {
+        var square = document.createElement('button');
+        square.type = 'button';
+        square.dataset.place = 'Row ' + (r + 1) + ', square ' + (c + 1);
+        put(square, kind);
+        square.addEventListener('click', function () { put(square, block); });
+        wall.appendChild(square);
+      });
+    });
+    var tools = document.querySelectorAll('.tools button[data-c]');
+    tools.forEach(function (tool) {
+      tool.addEventListener('click', function () {
+        block = tool.dataset.c;
+        tools.forEach(function (t) { t.setAttribute('aria-pressed', t === tool); });
+      });
+    });
+    document.getElementById('clear').addEventListener('click', function () {
+      wall.querySelectorAll('button').forEach(function (square) { put(square, '0'); });
+    });
+  </script>
 </body>
 </html>
-

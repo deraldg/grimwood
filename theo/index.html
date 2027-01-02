@@ -4,75 +4,145 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Theo - Grimwood Family Portal</title>
-  <meta name="description" content="Theo's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Theo's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Theo's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #ffd23f; color: #14213d; font: 18px/1.55 "Trebuchet MS", "Gill Sans", sans-serif; }
+    header { padding: 3vh clamp(18px, 5vw, 64px) 0; }
+    h1 { font-size: clamp(5rem, 21vw, 17rem); line-height: .8; letter-spacing: -.05em; }
+    header p { font-size: clamp(1.2rem, 2.4vw, 1.7rem); max-width: 34ch; margin-top: 28px; }
+    .train { display: block; width: 100%; height: auto; margin-top: 24px; }
+    .cars { animation: arrive 2.4s cubic-bezier(.15, .7, .2, 1) both; }
+    @keyframes arrive { from { transform: translateX(-900px); } }
+    .line { background: #14213d; color: #fff; padding: 48px clamp(18px, 5vw, 64px) 64px; }
+    .line h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.1; }
+    .line > p { margin: 10px 0 40px; max-width: 52ch; }
+    .stops { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); row-gap: 44px; }
+    .stops li { border-top: 8px solid #ef3e36; position: relative; padding: 26px 18px 0 0; }
+    .stops li::before { content: ""; position: absolute; top: -17px; left: 0; width: 26px; height: 26px; border-radius: 50%; background: #fff; border: 7px solid #ef3e36; }
+    .stops button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 0; color: inherit; }
+    .stops svg { display: block; width: 96px; margin-bottom: 10px; }
+    .country { display: block; font-weight: bold; font-size: 1.25rem; }
+    .capital { color: #ffd23f; text-decoration: underline; text-underline-offset: 4px; }
+    .found .capital { text-decoration: none; font-size: 1.25rem; }
+    :focus-visible { outline: 4px solid #ef3e36; outline-offset: 5px; }
+    .line :focus-visible { outline-color: #fff; }
+    .more { padding: 56px clamp(18px, 5vw, 64px); font-size: 1.25rem; }
+    .more p { max-width: 46ch; }
+    @media (max-width: 760px) { .stops { grid-template-columns: 1fr 1fr; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../nathan/">Nathan</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../nathan/">Nathan's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Theo</h1>
-            <p class="lede">
-              This space belongs to Theo. It is part of the Grimwood Family
-              Portal, on Nathan's branch, and it is Theo's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Theo</h2>
-            <p>
-              This is only a starter page. Theo can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </header>
+  <header>
+    <h1>Theo</h1>
+    <p>Theo loves trains, facts, and the flags and capitals of the world.</p>
+    <svg class="train" viewBox="0 0 1200 190" role="img" aria-label="A red and blue train on a track">
+      <g class="cars">
+        <path d="M730 30h210q90 0 150 80v40H730z" fill="#ef3e36"/>
+        <path d="M955 52h20q52 8 82 48H955z" fill="#bfe9ff"/>
+        <rect x="760" y="54" width="52" height="42" rx="6" fill="#bfe9ff"/><rect x="830" y="54" width="52" height="42" rx="6" fill="#bfe9ff"/>
+        <rect x="390" y="30" width="324" height="120" rx="8" fill="#14213d"/><rect x="50" y="30" width="324" height="120" rx="8" fill="#14213d"/>
+        <g fill="#ffd23f"><rect x="76" y="54" width="52" height="42" rx="6"/><rect x="150" y="54" width="52" height="42" rx="6"/><rect x="224" y="54" width="52" height="42" rx="6"/><rect x="298" y="54" width="52" height="42" rx="6"/><rect x="416" y="54" width="52" height="42" rx="6"/><rect x="490" y="54" width="52" height="42" rx="6"/><rect x="564" y="54" width="52" height="42" rx="6"/><rect x="638" y="54" width="52" height="42" rx="6"/></g>
+        <g fill="#fff" stroke="#14213d" stroke-width="9"><circle cx="110" cy="154" r="17"/><circle cx="310" cy="154" r="17"/><circle cx="450" cy="154" r="17"/><circle cx="650" cy="154" r="17"/><circle cx="790" cy="154" r="17"/><circle cx="1020" cy="154" r="17"/></g>
+      </g>
+      <path d="M0 181h1200" stroke="#14213d" stroke-width="8"/>
+    </svg>
+  </header>
 
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Theo</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Theo's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../nathan/">
-          <span class="tag blue">Family</span>
-          <strong>Nathan</strong>
-          <span>Go to Nathan's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
+  <main>
+    <section class="line">
+      <h2>Name the capital at every stop</h2>
+      <p>Look at the flag, take a guess, then press the stop to check.</p>
+      <ul class="stops">
+      <li>
+        <button type="button" data-capital="Tokyo">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></svg>
+          <span class="country">Japan</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Abuja">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#008751"/><rect x="20" width="20" height="40" fill="#fff"/></svg>
+          <span class="country">Nigeria</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Stockholm">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#006aa7"/><path d="M0 16h60v8H0zM18 0h8v40h-8z" fill="#fecc00"/></svg>
+          <span class="country">Sweden</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Bogotá">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fcd116"/><rect y="20" width="60" height="10" fill="#003893"/><rect y="30" width="60" height="10" fill="#ce1126"/></svg>
+          <span class="country">Colombia</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Tallinn">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#fff"/><rect width="60" height="13.3" fill="#0072ce"/><rect y="13.3" width="60" height="13.4" fill="#000"/></svg>
+          <span class="country">Estonia</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Bamako">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#14b53a"/><rect x="20" width="20" height="40" fill="#fcd116"/><rect x="40" width="20" height="40" fill="#ce1126"/></svg>
+          <span class="country">Mali</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Dublin">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#169b62"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#ff883e"/></svg>
+          <span class="country">Ireland</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" data-capital="Vienna">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#c8102e"/><rect y="13.3" width="60" height="13.4" fill="#fff"/></svg>
+          <span class="country">Austria</span>
+          <span class="capital" aria-live="polite">Capital?</span>
+        </button>
+      </li>
+      </ul>
+    </section>
+    <section class="more">
+      <p>Theo likes to read, loves Minecraft, and is talented in art.</p>
     </section>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Theo can change any of it.</p>
   </footer>
+
+  <script>
+    // Pressing a stop shows its capital. Pressing it again hides it.
+    document.querySelectorAll('.stops button').forEach(function (stop) {
+      stop.addEventListener('click', function () {
+        var found = stop.classList.toggle('found');
+        stop.querySelector('.capital').textContent = found ? stop.dataset.capital : 'Capital?';
+      });
+    });
+  </script>
 </body>
 </html>
-

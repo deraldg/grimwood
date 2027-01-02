@@ -4,75 +4,117 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Natalie - Grimwood Family Portal</title>
-  <meta name="description" content="Natalie's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Natalie's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Natalie's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #ffd9e6; color: #3b1457; font: 18px/1.6 Verdana, Geneva, sans-serif; }
+    header { text-align: center; padding: 0 18px; }
+    .window { display: block; width: min(1000px, 100%); margin: 0 auto; }
+    .sign { font: italic bold 100px Georgia, "Times New Roman", serif; }
+    header p { font-size: clamp(1.1rem, 2vw, 1.4rem); max-width: 36ch; margin: 26px auto 60px; }
+    .studio { background: #5b2a86; color: #fff; padding: 52px 18px 64px; }
+    .studio > div { max-width: 1000px; margin: 0 auto; }
+    h2 { font: italic bold clamp(2rem, 5vw, 3.4rem)/1.1 Georgia, "Times New Roman", serif; }
+    .studio p { margin: 10px 0 22px; }
+    canvas { display: block; width: 100%; height: auto; background: #fff; border-radius: 4px; touch-action: none; cursor: crosshair; }
+    .paints { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px; align-items: center; }
+    .paints button { width: 52px; height: 52px; border: 4px solid #fff; border-radius: 50% 46% 54% 48%; }
+    .paints button[aria-pressed="true"] { box-shadow: 0 0 0 5px #ffb000; }
+    .paints .wash { width: auto; border-radius: 4px; padding: 0 20px; background: #fff; color: #3b1457; }
+    :focus-visible { outline: 4px solid #ffb000; outline-offset: 7px; }
+    .likes { max-width: 1000px; margin: 0 auto; padding: 60px 18px; }
+    .likes p { font-size: 1.15rem; max-width: 52ch; margin-top: 16px; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../nathan/">Nathan</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../nathan/">Nathan's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Natalie</h1>
-            <p class="lede">
-              This space belongs to Natalie. It is part of the Grimwood Family
-              Portal, on Nathan's branch, and it is Natalie's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Natalie</h2>
-            <p>
-              This is only a starter page. Natalie can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
+  <header>
+    <svg class="window" viewBox="0 0 1000 440" role="img" aria-labelledby="sign">
+      <title id="sign">A shop window with the name Natalie on the sign, books, paints, and shopping bags</title>
+      <rect x="40" y="0" width="920" height="120" fill="#5b2a86"/>
+      <text class="sign" x="500" y="92" text-anchor="middle" fill="#fff">Natalie</text>
+      <rect x="40" y="120" width="920" height="300" fill="#5b2a86"/><rect x="64" y="120" width="872" height="276" fill="#fff6d8"/>
+      <g transform="translate(0 72)"><rect x="90" y="170" width="30" height="130" fill="#3157d5"/><rect x="122" y="150" width="24" height="150" fill="#ff5d8f"/><rect x="148" y="186" width="36" height="114" fill="#00a59b"/><rect x="186" y="160" width="22" height="140" fill="#ffb000"/><rect x="210" y="176" width="30" height="124" fill="#5b2a86"/><rect x="242" y="146" width="26" height="154" fill="#ff5d8f"/>
+        <g transform="translate(360 0)"><rect y="210" width="60" height="90" rx="8" fill="#00a59b"/><rect x="-6" y="196" width="72" height="20" rx="5" fill="#3b1457"/><path d="M30 196L12 136M34 196l20-66M30 196l2-60" stroke="#3b1457" stroke-width="8" stroke-linecap="round"/><path d="M4 138q-2-26 4-30q12 8 10 28zM47 132q2-26 12-28q8 12 2 30zM24 138q0-28 8-32q9 8 8 32z" fill="#ff5d8f"/></g>
+        <g transform="translate(470 220)"><path d="M0 80q-6-82 84-80t84 62q-6 30-40 18t-36 14q-6 14-92-14z" transform="translate(0 -14)" fill="#d99a5b"/><circle cx="40" cy="30" r="13" fill="#3157d5"/><circle cx="76" cy="14" r="13" fill="#ff5d8f"/><circle cx="116" cy="18" r="13" fill="#ffb000"/></g>
+        <g><path d="M700 170h96l10 130H690z" fill="#ff5d8f"/><path d="M724 190v-26q24-46 48 0v26" fill="none" stroke="#3b1457" stroke-width="6"/><path d="M820 210h76l8 90h-92z" fill="#3157d5"/><path d="M840 226v-20q18-36 36 0v20" fill="none" stroke="#3b1457" stroke-width="6"/></g>
+      </g>
+      <rect x="64" y="372" width="872" height="24" fill="#d99a5b"/>
+      <path d="M40 120h920v34a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0a46 40 0 0 1-92 0z" fill="#ff5d8f"/>
+      <g fill="#fff"><path id="stripe" d="M132 120h92v34a46 40 0 0 1-92 0z"/><use href="#stripe" x="184"/><use href="#stripe" x="368"/><use href="#stripe" x="552"/><use href="#stripe" x="736"/></g>
+    </svg>
+    <h1 style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">Natalie</h1>
+    <p>Natalie likes to read, sometimes paints, and loves to shop.</p>
+  </header>
+
+  <main>
+    <section class="studio">
+      <div>
+        <h2>Paint something</h2>
+        <p>Pick a color and draw with your mouse or finger.</p>
+        <canvas id="picture" width="1000" height="420" aria-label="Painting area"></canvas>
+        <div class="paints">
+          <button type="button" style="background:#ff5d8f" aria-label="Pink" aria-pressed="true"></button>
+          <button type="button" style="background:#3157d5" aria-label="Blue" aria-pressed="false"></button>
+          <button type="button" style="background:#00a59b" aria-label="Teal" aria-pressed="false"></button>
+          <button type="button" style="background:#ffb000" aria-label="Yellow" aria-pressed="false"></button>
+          <button type="button" style="background:#3b1457" aria-label="Purple" aria-pressed="false"></button>
+          <button type="button" class="wash">Start over</button>
         </div>
       </div>
-    </header>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Natalie</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Natalie's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../nathan/">
-          <span class="tag blue">Family</span>
-          <strong>Nathan</strong>
-          <span>Go to Nathan's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
+    </section>
+    <section class="likes">
+      <h2>Favorite games</h2>
+      <p>Natalie loves Sonic the Hedgehog, Five Nights at Freddy's, and Minecraft. She is talented in art, too.</p>
     </section>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Natalie can change any of it.</p>
   </footer>
+
+  <script>
+    // A small painting program.
+    var picture = document.getElementById('picture');
+    var brush = picture.getContext('2d');
+    var color = '#ff5d8f';
+    var last = null;
+    function spot(e) {
+      var box = picture.getBoundingClientRect();
+      return [(e.clientX - box.left) * picture.width / box.width, (e.clientY - box.top) * picture.height / box.height];
+    }
+    function paint(e) {
+      if (!last) return;
+      var now = spot(e);
+      brush.strokeStyle = color; brush.lineWidth = 18; brush.lineCap = 'round';
+      brush.beginPath(); brush.moveTo(last[0], last[1]); brush.lineTo(now[0], now[1]); brush.stroke();
+      last = now;
+    }
+    picture.addEventListener('pointerdown', function (e) { picture.setPointerCapture(e.pointerId); last = spot(e); paint(e); });
+    picture.addEventListener('pointermove', paint);
+    picture.addEventListener('pointerup', function () { last = null; });
+    picture.addEventListener('pointercancel', function () { last = null; });
+    var paints = document.querySelectorAll('.paints button:not(.wash)');
+    paints.forEach(function (pot) {
+      pot.addEventListener('click', function () {
+        color = pot.style.backgroundColor;
+        paints.forEach(function (p) { p.setAttribute('aria-pressed', p === pot); });
+      });
+    });
+    document.querySelector('.wash').addEventListener('click', function () { brush.clearRect(0, 0, picture.width, picture.height); });
+  </script>
 </body>
 </html>
-
