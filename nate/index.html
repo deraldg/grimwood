@@ -4,74 +4,89 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nate - Grimwood Family Portal</title>
-  <meta name="description" content="Nate's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Nate's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Nate's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #6b1f1a; color: #ffe9c9; font: 19px/1.6 Baskerville, "Baskerville Old Face", "Hoefler Text", Garamond, serif; }
+    .violin { position: relative; min-height: min(78vh, 760px); overflow: hidden; background: #b5541c; display: grid; align-items: end; }
+    .hole { position: absolute; top: 6%; height: min(84%, 80vw); width: auto; fill: #35100c; }
+    .hole.left { left: 5%; } .hole.right { right: 5%; transform: scaleX(-1); }
+    .board { position: absolute; left: 50%; top: 0; bottom: 0; width: min(46vw, 430px); transform: translateX(-50%); display: grid; grid-template-columns: repeat(4, 1fr); background: #24100d; }
+    .board button { background: none; border: 0; position: relative; color: #ffe9c9; padding: 0; display: flex; align-items: start; justify-content: center; }
+    .board button::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: var(--w); margin-left: calc(var(--w) / -2); background: #e9d8b4; }
+    .board button:hover::before { background: #fff; }
+    .board span { position: relative; background: #24100d; padding: 2px 10px; margin-top: 20px; font-size: 1.5rem; }
+    .board .ring::before { animation: ring .7s linear; }
+    @keyframes ring { 0%, 20%, 40%, 60%, 80% { transform: translateX(5px); } 10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); } 100% { transform: none; } }
+    h1 { position: relative; pointer-events: none; text-align: center; font-weight: normal; font-size: clamp(6rem, 25vw, 20rem); line-height: .8; padding-bottom: 5vh; color: #ffe9c9; text-shadow: 0 0 26px #24100d; }
+    .words { padding: 56px clamp(18px, 5vw, 64px) 40px; max-width: 900px; margin: 0 auto; }
+    .words p { font-size: clamp(1.4rem, 3vw, 2.1rem); line-height: 1.4; }
+    .words p + p { font-size: 1.25rem; margin-top: 22px; max-width: 50ch; }
+    :focus-visible { outline: 4px solid #fff; outline-offset: -6px; }
+    a:focus-visible { outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../jenny/">Jenny</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../jenny/">Jenny's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Nate</h1>
-            <p class="lede">
-              This space belongs to Nate. It is part of the Grimwood Family
-              Portal, on Jenny's branch, and it is Nate's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Nate</h2>
-            <p>
-              This is only a starter page. Nate can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
+  <main>
+    <div class="violin">
+      <svg class="hole left" viewBox="0 0 100 400" aria-hidden="true"><path d="M74 46a18 18 0 1 0-20 18q-22 40-14 110q8 76 2 124q-4 32-16 36a18 18 0 1 0 18 18q30-40 24-130q-8-90-4-130q2-22 10-46z"/><path d="M28 196l42-10v10l-42 10z"/></svg>
+      <svg class="hole right" viewBox="0 0 100 400" aria-hidden="true"><path d="M74 46a18 18 0 1 0-20 18q-22 40-14 110q8 76 2 124q-4 32-16 36a18 18 0 1 0 18 18q30-40 24-130q-8-90-4-130q2-22 10-46z"/><path d="M28 196l42-10v10l-42 10z"/></svg>
+      <div class="board" role="group" aria-label="Violin strings">
+        <button type="button" data-note="196" style="--w:7px" aria-label="Pluck the G string"><span>G</span></button>
+        <button type="button" data-note="293.66" style="--w:5px" aria-label="Pluck the D string"><span>D</span></button>
+        <button type="button" data-note="440" style="--w:4px" aria-label="Pluck the A string"><span>A</span></button>
+        <button type="button" data-note="659.25" style="--w:2px" aria-label="Pluck the E string"><span>E</span></button>
       </div>
-    </header>
-
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Nate</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Nate's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../jenny/">
-          <span class="tag blue">Family</span>
-          <strong>Jenny</strong>
-          <span>Go to Jenny's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
-    </section>
+      <h1>Nate</h1>
+    </div>
+    <div class="words">
+      <p>Nate plays the violin. Press a string to hear its note.</p>
+      <p>He is a junior in college, quirky, and likes The Mandalorian and the game Aquanaut.</p>
+    </div>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Nate can change any of it.</p>
   </footer>
+
+  <script>
+    // Each string plays its real open note: G, D, A, or E.
+    var audio;
+    document.querySelectorAll('.board button').forEach(function (string) {
+      string.addEventListener('click', function () {
+        audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+        audio.resume();
+        var now = audio.currentTime;
+        [1, 2, 3].forEach(function (part) {
+          var tone = audio.createOscillator();
+          var volume = audio.createGain();
+          tone.type = 'triangle';
+          tone.frequency.value = string.dataset.note * part;
+          volume.gain.setValueAtTime(0.0001, now);
+          volume.gain.exponentialRampToValueAtTime(0.22 / part, now + 0.01);
+          volume.gain.exponentialRampToValueAtTime(0.0001, now + 1.6 / part);
+          tone.connect(volume); volume.connect(audio.destination);
+          tone.start(now); tone.stop(now + 1.7);
+        });
+        string.classList.remove('ring');
+        void string.offsetWidth;
+        string.classList.add('ring');
+      });
+    });
+  </script>
 </body>
 </html>

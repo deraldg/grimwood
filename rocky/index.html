@@ -4,75 +4,90 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rocky - Grimwood Family Portal</title>
-  <meta name="description" content="Rocky's family space in the Grimwood Family Portal.">
-  <link rel="stylesheet" href="../assets/site.css">
+  <meta name="description" content="Rocky's home page in the Grimwood Family Portal.">
+  <!-- Asks search engines not to list this page. -->
+  <meta name="robots" content="noindex">
+  <style>
+    /* Colors and styles for Rocky's page. Change anything you like. */
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, p { margin: 0; }
+    button { font: inherit; cursor: pointer; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 18px clamp(18px, 5vw, 64px); }
+    .links a { color: inherit; padding: 6px 0; }
+    body { background: #1f4d36; color: #f3f0d7; font: 19px/1.6 "Palatino Linotype", Palatino, "Book Antiqua", serif; }
+    header { padding: 2vh clamp(18px, 5vw, 64px) 0; max-width: 900px; }
+    h1 { font-size: clamp(4.5rem, 15vw, 11rem); line-height: .9; font-weight: normal; }
+    header p { font-size: clamp(1.25rem, 2.6vw, 1.8rem); line-height: 1.4; max-width: 30ch; margin-top: 18px; }
+    .forest { position: relative; margin-top: 10px; }
+    .forest svg { display: block; width: 100%; height: clamp(340px, 46vw, 600px); cursor: pointer; }
+    .sprout { transform-box: fill-box; transform-origin: 50% 100%; animation: grow .7s cubic-bezier(.2, 1.5, .4, 1) both; }
+    @keyframes grow { from { transform: scale(0); } }
+    .soil { background: #3a2618; padding: 30px clamp(18px, 5vw, 64px) 60px; }
+    .soil button { background: #e2502d; color: #fff; border: 0; border-radius: 40px 40px 10px 10px; padding: 16px 30px; font-weight: bold; }
+    .soil button { background: #b93a1b; }
+    .soil p { max-width: 50ch; margin-top: 26px; font-size: 1.2rem; }
+    footer { background: #3a2618; }
+    :focus-visible { outline: 4px solid #f5c95b; outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <div class="hero-inner">
-        <nav class="nav" aria-label="Primary">
-          <a class="brand" href="../index.html">
-            <span class="mark">G</span>
-            <span>Grimwood Family</span>
-          </a>
-          <div class="nav-links">
-            <a href="../nathan/">Nathan</a>
-            <a href="../index.html#family">Family</a>
-            <a href="../index.html#interests">Interests</a>
-            <a href="../index.html#archive">Archive</a>
-            <a href="../index.html#projects">Projects</a>
-          </div>
-        </nav>
+  <nav class="links" aria-label="Family pages">
+    <a href="../index.html">Grimwood Family</a>
+    <a href="../nathan/">Nathan's page</a>
+  </nav>
 
-        <div class="hero-grid">
-          <div>
-            <div class="kicker">Family space</div>
-            <h1>Rocky</h1>
-            <p class="lede">
-              This space belongs to Rocky. It is part of the Grimwood Family
-              Portal, on Nathan's branch, and it is Rocky's to work with.
-            </p>
-          </div>
-          <aside class="hero-card">
-            <h2>Ready for Rocky</h2>
-            <p>
-              This is only a starter page. Rocky can change the words, add pages
-              and pictures, or replace all of it.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </header>
+  <header>
+    <h1>Rocky</h1>
+    <p>Rocky likes nature, mushrooms, and soccer.</p>
+  </header>
 
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <div class="kicker">Just getting started</div>
-          <h2>What goes here is up to Rocky</h2>
-        </div>
-        <p>
-          Nothing has been filled in on Rocky's behalf.
-        </p>
-      </div>
-      <div class="grid">
-        <a class="tile" href="../nathan/">
-          <span class="tag blue">Family</span>
-          <strong>Nathan</strong>
-          <span>Go to Nathan's family space.</span>
-        </a>
-        <a class="tile" href="../index.html">
-          <span class="tag">Home</span>
-          <strong>Portal home</strong>
-          <span>Return to the Grimwood Family Portal.</span>
-        </a>
-      </div>
-    </section>
+  <main>
+    <div class="forest">
+      <svg id="forest" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A forest floor with mushrooms and a soccer ball">
+        <defs>
+          <g id="red"><path d="M-13 0q7-46 2-82h24q-6 40 2 82z" fill="#f3e6c4"/><path d="M-62-74q8-66 62-66t62 66q-62 20-124 0z" fill="#e2502d"/><g fill="#f3e6c4"><circle cx="-26" cy="-100" r="9"/><circle cx="8" cy="-118" r="8"/><circle cx="34" cy="-92" r="10"/></g></g>
+          <g id="gold"><path d="M-8 0q4-50 0-96h16q-5 50 2 96z" fill="#e9c98b"/><path d="M-36-88q34-64 72 0q-36 16-72 0z" fill="#f0a830"/></g>
+          <g id="brown"><path d="M-22 0q10-30 2-56h42q-10 28 2 56z" fill="#e9dcc0"/><path d="M-70-48q4-58 70-58t70 58q-70 24-140 0z" fill="#9a5b34"/></g>
+        </defs>
+        <g fill="#173b2a"><path d="M90 0h70l20 430H70zM390 0h50l16 420h-84zM760 0h80l18 430H738zM1060 0h60l20 430h-98z"/></g>
+        <path d="M0 400q160-50 330-10t340-10t300 0t230-10v160H0z" fill="#3f7a46"/>
+        <g id="grown"></g>
+        <use href="#red" transform="translate(250 440) scale(1.6)"/><use href="#red" transform="translate(360 455) scale(.8)"/>
+        <use href="#brown" transform="translate(930 450) scale(1.5)"/><use href="#gold" transform="translate(1070 450) scale(1.2)"/><use href="#gold" transform="translate(1120 460) scale(.8)"/>
+        <g transform="translate(640 420)"><circle r="52" fill="#fff"/><g fill="#1b2a22"><path d="M0-20l19 14-7 22h-24l-7-22z"/><path d="M-18-49q18-6 36 0L0-37zM48-20q6 18 0 36L36 2zM-48-20q-6 18 0 36L-36 2zM14 50q18-6 26-18l-20 2zM-14 50q-18-6-26-18l20 2z"/></g><g stroke="#1b2a22" stroke-width="3"><path d="M0-20v-17M19-6l17 8M12 16l8 18M-12 16l-8 18M-19-6l-17 8"/></g></g>
+        <path d="M0 470q200-30 420-6t420-4t360 0v60H0z" fill="#3a2618"/>
+      </svg>
+    </div>
+    <div class="soil">
+      <button type="button" id="plant">Grow a mushroom</button>
+      <p>Rocky loves Minecraft and is talented in art.</p>
+    </div>
   </main>
 
-  <footer class="footer">
-    Grimwood Family Portal.
+  <footer class="links">
+    <p>This is a starter page. Rocky can change any of it.</p>
   </footer>
+
+  <script>
+    // The button, or a click on the forest, grows a new mushroom.
+    var grown = document.getElementById('grown');
+    var kinds = ['#red', '#gold', '#brown'];
+    function grow() {
+      var svg = 'http://www.w3.org/2000/svg';
+      var place = document.createElementNS(svg, 'g');
+      var mushroom = document.createElementNS(svg, 'g');
+      var shape = document.createElementNS(svg, 'use');
+      var size = 0.5 + Math.random() * 0.8;
+      place.setAttribute('transform', 'translate(' + (330 + Math.random() * 560) + ' ' + (425 + Math.random() * 35) + ') scale(' + size + ')');
+      mushroom.setAttribute('class', 'sprout');
+      shape.setAttribute('href', kinds[Math.floor(Math.random() * kinds.length)]);
+      mushroom.appendChild(shape); place.appendChild(mushroom); grown.appendChild(place);
+      if (grown.children.length > 40) grown.firstChild.remove();
+    }
+    document.getElementById('plant').addEventListener('click', grow);
+    document.getElementById('forest').addEventListener('click', grow);
+  </script>
 </body>
 </html>
-
